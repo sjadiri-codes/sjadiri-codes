@@ -3,13 +3,6 @@
   <img src="./banner.png" width="100%" alt="Developer banner">
 </p>
 
-# Soufiane Jadiri
-
-### Software Engineering Student | 1337 Coding School
-
-Building my foundations in software engineering,
-algorithms, and low-level programming.
-
 [GitHub](https://github.com/sjadiri-codes) • [LinkedIn](https://linkedin.com/in/soufiane-jadiri)
 
 </div>
