@@ -3,7 +3,7 @@
   <img src="./banner.png" width="100%" alt="Developer banner">
 </p>
 
-[GitHub](https://github.com/sjadiri-codes) • [LinkedIn](https://linkedin.com/in/soufiane-jadiri)
+[GitHub](https://github.com/sjadiri-codes) • [LinkedIn](https://linkedin.com/in/soufiane-jadiri) • [LeetCode](https://leetcode.com/u/YOUR_USERNAME/)
 
 </div>
 
