@@ -28,13 +28,15 @@ algorithms, and low-level programming.
 - Tools: Git, Linux, Make, Neovim
 - Concepts: Data Structures, Algorithms, Memory Management
 
+
 ## Featured Projects
 
-| Project | Description | Language |
+| **Project** | **Description** | **Language** |
 |---|---|---|
-| Libft | Custom C standard library | C |
-| get_next_line | Reading files line by line | C |
 | push_swap | Sorting algorithms using two stacks | C |
+| get_next_line | Reading files line by line | C |
+| ft_printf | Custom implementation of printf | C |
+| Libft | Custom C standard library | C |
 
 ## GitHub Statistics
 
@@ -44,28 +46,37 @@ algorithms, and low-level programming.
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ### Tools
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Make](https://img.shields.io/badge/Make-427819?style=flat-square&logo=gnu&logoColor=white)
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
-
 
 ## Featured Projects
 
-### [push_swap](YOUR_REPOSITORY_URL)
+### [push_swap](https://github.com/sjadiri-codes/push_swap)
+
 Sorting algorithms using two stacks, with a focus on minimizing operations and optimizing performance.
 
 **Technologies:** C, Algorithms, Data Structures
 
-### [get_next_line](YOUR_REPOSITORY_URL)
+### [get_next_line](https://github.com/sjadiri-codes/get_next_line)
+
 A line-reading function that handles file descriptors, buffering, and dynamic memory allocation.
 
 **Technologies:** C, File I/O, Memory Management
 
-### [libft](YOUR_REPOSITORY_URL)
+### [ft_printf](https://github.com/sjadiri-codes/ft_printf)
+
+A custom implementation of the standard printf function, supporting multiple format specifiers and variadic arguments.
+
+**Technologies:** C, Variadic Functions, Formatted Output
+
+### [libft](https://github.com/sjadiri-codes/libft)
+
 A custom C library implementing essential standard library functions from scratch.
 
 **Technologies:** C, Pointers, Memory Management
-
