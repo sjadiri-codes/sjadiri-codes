@@ -17,6 +17,13 @@
 - Passionate about low-level programming and computer architecture.
 - Continuously improving my problem-solving skills.
 
+## Current Focus
+
+- Working on push_swap at 1337 Coding School.
+- Improving my knowledge of algorithms and data structures.
+- Exploring low-level programming and computer architecture.
+- Developing my problem-solving skills.
+
 ## Technologies & Tools
 
 ### Languages
