@@ -1,6 +1,7 @@
-## Hi there 👋
 
 <div align="center">
+
+<img src="./banner.png" width="100%" alt="Developer Banner">
 
 # Soufiane Jadiri
 
@@ -9,7 +10,7 @@
 Building my foundations in software engineering,
 algorithms, and low-level programming.
 
-[GitHub](https://github.com/sjadiri-codes) • [LinkedIn]([YOUR_LINKEDIN_URL](https://linkedin.com/in/soufiane-jadiri))
+[GitHub](https://github.com/sjadiri-codes) • [LinkedIn](https://linkedin.com/in/soufiane-jadiri)
 
 </div>
 
@@ -17,30 +18,13 @@ algorithms, and low-level programming.
 
 ## About Me
 
-- 🎓 Software Engineering Student at 1337 Coding School.
-- 💻 Interested in algorithms, data structures, and systems programming.
-- 🐍 Currently learning Python.
-- 🧠 Improving my problem-solving and software engineering skills.
+- Software Engineering Student at 1337 Coding School.
+- Interested in algorithms, data structures, and systems programming.
+- Currently learning C, Python, and Bash.
+- Passionate about low-level programming and computer architecture.
+- Continuously improving my problem-solving skills.
 
 ## Technologies & Tools
-
-- Languages: C, Python
-- Tools: Git, Linux, Make, Neovim
-- Concepts: Data Structures, Algorithms, Memory Management
-
-
-## Featured Projects
-
-| **Project** | **Description** | **Language** |
-|---|---|---|
-| push_swap | Sorting algorithms using two stacks | C |
-| get_next_line | Reading files line by line | C |
-| ft_printf | Custom implementation of printf | C |
-| Libft | Custom C standard library | C |
-
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sjadiri-codes&show_icons=true&theme=github_dark)
 
 ### Languages
 
@@ -57,26 +41,27 @@ algorithms, and low-level programming.
 
 ## Featured Projects
 
-### [push_swap](https://github.com/sjadiri-codes/push_swap)
+| Project | Description | Key Concepts |
+| :--- | :--- | :--- |
+| [push_swap](https://github.com/sjadiri-codes/push_swap) | Sorting integers using two stacks and a limited set of operations. | Algorithms, Data Structures, Optimization |
+| [get_next_line](https://github.com/sjadiri-codes/get_next_line) | Reading files line by line using buffers and file descriptors. | File I/O, Static Variables, Memory Management |
+| [ft_printf](https://github.com/sjadiri-codes/ft_printf) | Reimplementation of the standard printf function. | Variadic Functions, Formatted Output |
+| [libft](https://github.com/sjadiri-codes/libft) | Implementation of essential C standard library functions. | Pointers, Memory Management |
 
-Sorting algorithms using two stacks, with a focus on minimizing operations and optimizing performance.
+## GitHub Statistics
 
-**Technologies:** C, Algorithms, Data Structures
+<div align="center">
 
-### [get_next_line](https://github.com/sjadiri-codes/get_next_line)
+<img src="https://github-readme-stats.vercel.app/api?username=sjadiri-codes&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics" />
 
-A line-reading function that handles file descriptors, buffering, and dynamic memory allocation.
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sjadiri-codes&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 
-**Technologies:** C, File I/O, Memory Management
+</div>
 
-### [ft_printf](https://github.com/sjadiri-codes/ft_printf)
+---
 
-A custom implementation of the standard printf function, supporting multiple format specifiers and variadic arguments.
+<div align="center">
 
-**Technologies:** C, Variadic Functions, Formatted Output
+*Learning, building, and improving every day.*
 
-### [libft](https://github.com/sjadiri-codes/libft)
-
-A custom C library implementing essential standard library functions from scratch.
-
-**Technologies:** C, Pointers, Memory Management
+</div>
